@@ -1,0 +1,107 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f1f3f6; /* Flipkart page background */
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Main Container styled exactly like the yellow section banner */
+.people-viewed-container {
+    background-color: #FCD200; /* Flipkart's specific background yellow */
+    width: 100%;
+    max-width: 1240px;
+    padding: 16px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Header Text */
+.section-title {
+    font-size: 22px;
+    font-weight: 500;
+    color: #212121;
+    margin-bottom: 12px;
+    padding-left: 4px;
+}
+
+/* Card Row Layout */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* Individual Product Cards */
+.product-card {
+    background-color: #ffffff;
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Smooth lift effect on hover matching standard web behavior */
+.product-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Container with fixed height for symmetry */
+.image-wrapper {
+    width: 100%;
+    height: 240px; 
+    background-color: #fcfcfc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+}
+
+.image-wrapper img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Ensures images scale down nicely without distortion */
+}
+
+/* Text Detail Container */
+.card-details {
+    padding: 14px 16px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    border-top: 1px solid #f0f0f0;
+}
+
+/* Product Category Name */
+.product-name {
+    font-size: 14px;
+    color: #212121;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Offer/Discount Label */
+.discount-tag {
+    font-size: 14px;
+    color: #212121;
+    font-weight: 500;
+}
+
+/* Specifically for bolded text items like "65-80% Off" */
+.text-bold {
+    font-weight: 700;
+    color: #000000;
+}
+
